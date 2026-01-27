@@ -56,7 +56,15 @@ export const experiencesData = [
     description:
       "Currently working as a Frontend Developer at Softcell Technologies, focusing on React, Next.js, TypeScript, Tailwind, Jotai and Ant Design.",
     icon: React.createElement(FaReact),
-    date: "Oct 2024 - Present",
+    date: "Oct 2024 - Sept 2025",
+  },
+  {
+    title: "Application Developer",
+    location: "Mumbai, MH",
+    description:
+      "Currently working as an Application Developer at Ingenero Technologies, focusing on React with Micro Frontends, TypeScript, Tailwind and MUI Design.",
+    icon: React.createElement(FaReact),
+    date: "Sept 2024 - Present",
   },
 ] as const;
 
