@@ -243,7 +243,6 @@ export const skillsData = [
   "Terraform",
   "Jenkins",
   "HashiCorp Vault",
-  "Azure",
   "Azure DevOps",
   "Argo CD",
   "Git",
@@ -255,6 +254,11 @@ export const skillsData = [
   "LLMs",
   "Prompt Engineering",
   "Ollama",
+  "Claude Code",
+  "Gemini",
+  "Codex",
+  "Co-Pilot",
+  "Open Source LLMs",
 
   // Other Tools
   "TanStack Table",
