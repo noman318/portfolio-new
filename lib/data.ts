@@ -9,6 +9,45 @@ import docAgentImg from "@/public/vectorforge.png";
 import vectorForgeImg from "@/public/docAnalyzerAgent.png";
 import React from "react";
 import { FaReact } from "react-icons/fa";
+import type { IconType } from "react-icons";
+import {
+  SiAmazonaws,
+  SiAntdesign,
+  SiArgo,
+  SiAzuredevops,
+  SiCss3,
+  SiDocker,
+  SiExpress,
+  SiFlask,
+  SiGit,
+  SiGithub,
+  SiHtml5,
+  SiJavascript,
+  SiJenkins,
+  SiKubernetes,
+  SiMicrosoftazure,
+  SiMongodb,
+  SiMongoose,
+  SiMui,
+  SiMysql,
+  SiNextdotjs,
+  SiNodedotjs,
+  SiOpenai,
+  SiPlaywright,
+  SiPrisma,
+  SiPython,
+  SiReact,
+  SiReacttable,
+  SiRecoil,
+  SiRedis,
+  SiRedux,
+  SiTailwindcss,
+  SiTerraform,
+  SiTypescript,
+  SiVault,
+  SiVite,
+  SiVitest,
+} from "react-icons/si";
 
 export const links = [
   {
@@ -203,65 +242,108 @@ export const projectsData = [
   },
 ] as const;
 
-export const skillsData = [
-  // Frontend
-  "HTML5",
-  "CSS3",
-  "JavaScript",
-  "TypeScript",
-  "React.js",
-  "Next.js",
-  "Vite",
-  "Tailwind CSS",
-  "Material UI",
-  "Ant Design",
+export type Skill = {
+  name: string;
+  icon?: IconType;
+  // Leave out for black logos so they follow the text color in dark mode.
+  color?: string;
+  // Used when react-icons doesn't have the logo.
+  image?: string;
+  invertInDark?: boolean;
+};
 
-  // State Management
-  "Redux Toolkit",
-  "Recoil",
-  "Jotai",
+export type SkillGroup = {
+  domain: string;
+  summary: string;
+  skills: Skill[];
+};
 
-  // Backend
-  "Node.js",
-  "Express.js",
-  "REST APIs",
-  "Python",
-  "Flask",
-
-  // Databases & Storage
-  "MongoDB",
-  "Mongoose",
-  "MySQL",
-  "Prisma",
-  "Redis",
-
-  // DevOps & Cloud
-  "AWS",
-  "Microsoft Azure",
-  "Docker",
-  "Kubernetes",
-  "Terraform",
-  "Jenkins",
-  "HashiCorp Vault",
-  "Azure DevOps",
-  "Argo CD",
-  "Git",
-  "GitHub",
-
-  // AI Engineering
-  "CrewAI",
-  "AI Agents",
-  "LLMs",
-  "Prompt Engineering",
-  "Ollama",
-  "Claude Code",
-  "Gemini",
-  "Codex",
-  "Co-Pilot",
-  "Open Source LLMs",
-
-  // Other Tools
-  "TanStack Table",
-  "Playwright",
-  "Vitest",
-] as const;
+export const skillsData: SkillGroup[] = [
+  {
+    domain: "Frontend",
+    summary: "What you see and click",
+    skills: [
+      { name: "HTML5", icon: SiHtml5, color: "#E34F26" },
+      { name: "CSS3", icon: SiCss3, color: "#1572B6" },
+      { name: "JavaScript", icon: SiJavascript, color: "#E8C500" },
+      { name: "TypeScript", icon: SiTypescript, color: "#3178C6" },
+      { name: "React.js", icon: SiReact, color: "#22B8DB" },
+      { name: "Next.js", icon: SiNextdotjs },
+      { name: "Vite", icon: SiVite, color: "#7C83FF" },
+      { name: "Tailwind CSS", icon: SiTailwindcss, color: "#06B6D4" },
+      { name: "Material UI", icon: SiMui, color: "#007FFF" },
+      { name: "Ant Design", icon: SiAntdesign, color: "#1677FF" },
+      { name: "Redux Toolkit", icon: SiRedux, color: "#8A5CD0" },
+      { name: "Recoil", icon: SiRecoil, color: "#3578E5" },
+      { name: "Jotai", image: "/skills/jotai.png" },
+      { name: "TanStack Table", icon: SiReacttable, color: "#FF4154" },
+    ],
+  },
+  {
+    domain: "Backend",
+    summary: "The logic behind the screen",
+    skills: [
+      { name: "Node.js", icon: SiNodedotjs, color: "#4B9B45" },
+      { name: "Express.js", icon: SiExpress },
+      { name: "REST APIs" },
+      { name: "Python", icon: SiPython, color: "#3776AB" },
+      { name: "Flask", icon: SiFlask },
+    ],
+  },
+  {
+    domain: "Databases",
+    summary: "Where information is stored",
+    skills: [
+      { name: "MongoDB", icon: SiMongodb, color: "#47A248" },
+      { name: "Mongoose", icon: SiMongoose, color: "#C13C3C" },
+      { name: "MySQL", icon: SiMysql, color: "#4A94C9" },
+      { name: "Prisma", icon: SiPrisma },
+      { name: "Redis", icon: SiRedis, color: "#DC382D" },
+    ],
+  },
+  {
+    domain: "DevOps & Cloud",
+    summary: "Getting apps online and keeping them running",
+    skills: [
+      { name: "AWS", icon: SiAmazonaws, color: "#F29100" },
+      { name: "Microsoft Azure", icon: SiMicrosoftazure, color: "#0078D4" },
+      { name: "Docker", icon: SiDocker, color: "#2496ED" },
+      { name: "Kubernetes", icon: SiKubernetes, color: "#326CE5" },
+      { name: "Terraform", icon: SiTerraform, color: "#8C5AC8" },
+      { name: "Jenkins", icon: SiJenkins, color: "#D24939" },
+      { name: "HashiCorp Vault", icon: SiVault },
+      { name: "Azure DevOps", icon: SiAzuredevops, color: "#0078D7" },
+      { name: "Argo CD", icon: SiArgo, color: "#EF7B4D" },
+      { name: "Git", icon: SiGit, color: "#F05032" },
+      { name: "GitHub", icon: SiGithub },
+    ],
+  },
+  {
+    domain: "AI",
+    summary: "Tools that read, write and automate",
+    skills: [
+      { name: "CrewAI", image: "/skills/crewai.svg" },
+      { name: "AI Agents" },
+      { name: "LLMs" },
+      { name: "Prompt Engineering" },
+      { name: "Ollama", image: "/skills/ollama.svg", invertInDark: true },
+      { name: "Claude Code", image: "/skills/claude.svg" },
+      { name: "Gemini", image: "/skills/gemini.svg" },
+      { name: "Codex", icon: SiOpenai },
+      {
+        name: "GitHub Copilot",
+        image: "/skills/github-copilot.svg",
+        invertInDark: true,
+      },
+      { name: "Open Source LLMs" },
+    ],
+  },
+  {
+    domain: "Testing",
+    summary: "Catching bugs before users do",
+    skills: [
+      { name: "Playwright", icon: SiPlaywright, color: "#2EAD33" },
+      { name: "Vitest", icon: SiVitest, color: "#6E9F18" },
+    ],
+  },
+];
