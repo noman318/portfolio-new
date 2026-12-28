@@ -6,7 +6,7 @@ import ProjectCard from "./ProjectCard";
 import { useSectionInView } from "@/hooks/hooks";
 
 const Projects = () => {
-  const { ref } = useSectionInView("Projects", 0.5);
+  const { ref } = useSectionInView("Projects", 0.1);
 
   return (
     <section className="mb-28 scroll-mt-28" id="projects" ref={ref}>

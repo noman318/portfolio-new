@@ -1,5 +1,6 @@
 import Header from "@/components/Header";
 import "./globals.css";
+import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import ActiveSectionContextProvider from "@/context/ActiveSectionContext";
 import { Toaster } from "react-hot-toast";
@@ -9,9 +10,21 @@ import ThemeContextProvider from "@/context/ThemeContextProvider";
 
 const inter = Inter({ subsets: ["latin"] });
 
-export const metadata = {
-  title: "Shaikh Noman",
-  description: "Shaikh Noman Portfolio",
+export const metadata: Metadata = {
+  metadataBase: new URL("https://portfolio-new-nu-murex.vercel.app"),
+  title: "Shaikh Noman | Full-Stack Developer",
+  description:
+    "Full-stack developer in Mumbai with 4+ years of experience building web apps with React, Next.js, Node.js and MongoDB.",
+  openGraph: {
+    title: "Shaikh Noman | Full-Stack Developer",
+    description:
+      "Web apps built end to end with the MERN stack and Next.js, from the interface to cloud deployment.",
+    url: "/",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+  },
 };
 
 export default function RootLayout({

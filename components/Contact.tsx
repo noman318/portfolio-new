@@ -36,9 +36,9 @@ const Contact = () => {
       </p>
 
       <form
-        className="mt-10 flex flex-col dark:text-black"
+        className="mt-10 flex flex-col text-left dark:text-black"
         action={async (formData) => {
-          const { data, error } = await sendEmail(formData);
+          const { error } = await sendEmail(formData);
 
           if (error) {
             toast.error(error);
@@ -48,18 +48,31 @@ const Contact = () => {
           toast.success("Email sent successfully!");
         }}
       >
+        <label
+          htmlFor="senderEmail"
+          className="mb-2 font-medium dark:text-white/80"
+        >
+          Your email
+        </label>
         <input
+          id="senderEmail"
+          autoComplete="email"
           className="h-14 px-4 rounded-lg borderBlack dark:bg-white dark:bg-opacity-80 dark:focus:bg-opacity-100 transition-all dark:outline-none"
           name="senderEmail"
           type="email"
           required
           maxLength={500}
-          placeholder="Your email"
         />
+        <label
+          htmlFor="message"
+          className="mb-2 mt-4 font-medium dark:text-white/80"
+        >
+          Your message
+        </label>
         <textarea
-          className="h-52 my-3 rounded-lg borderBlack p-4 dark:bg-white dark:bg-opacity-80 dark:focus:bg-opacity-100 transition-all dark:outline-none"
+          id="message"
+          className="mb-4 h-52 rounded-lg borderBlack p-4 dark:bg-white dark:bg-opacity-80 dark:focus:bg-opacity-100 transition-all dark:outline-none"
           name="message"
-          placeholder="Your message"
           required
           maxLength={5000}
         />

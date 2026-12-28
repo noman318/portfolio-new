@@ -21,6 +21,7 @@ import {
   SiFlask,
   SiGit,
   SiGithub,
+  SiGraphql,
   SiHtml5,
   SiJavascript,
   SiJenkins,
@@ -31,9 +32,12 @@ import {
   SiMui,
   SiMysql,
   SiNextdotjs,
+  SiNginx,
   SiNodedotjs,
   SiOpenai,
+  SiOpentelemetry,
   SiPlaywright,
+  SiPostgresql,
   SiPrisma,
   SiPython,
   SiReact,
@@ -41,6 +45,7 @@ import {
   SiRecoil,
   SiRedis,
   SiRedux,
+  SiSonarqube,
   SiTailwindcss,
   SiTerraform,
   SiTypescript,
@@ -78,36 +83,36 @@ export const links = [
 
 export const experiencesData = [
   {
-    title: "Full-Stack Developer",
+    title: "Application Developer",
     location: "Mumbai, MH",
     description:
-      "Worked at NeoSoft as a Full-Stack Developer, developing responsive web applications and REST APIs using React, Redux, TypeScript, Node.js, Mongoose and MongoDB. Focused on reusable components, application development and database integration.",
-    icon: React.createElement(FaLayerGroup),
-    date: "Sept 2022 - Feb 2024",
-  },
-  {
-    title: "Full-Stack Developer",
-    location: "Mumbai, MH",
-    description:
-      "Worked at Pytha 3D CAD, building interactive web applications using React, Next.js, TypeScript and Redux. Developed frontend features, integrated backend APIs and worked with Prisma, MySQL and Tailwind CSS.",
-    icon: React.createElement(FaCube),
-    date: "Feb 2024 - Oct 2024",
+      "Leading and maintaining two applications for oil and gas infrastructure projects at Ingenero Technologies. Cut load time by 70%, raised the SonarQube score by 80% through test-driven development, and introduced OpenTelemetry to the organisation. Also own the Azure DevOps pipelines and releases. Built with React, Vite, TypeScript, Jotai and Ant Design.",
+    icon: React.createElement(FaOilWell),
+    date: "Sept 2025 - Present",
   },
   {
     title: "Frontend Developer",
     location: "Mumbai, MH",
     description:
-      "Worked at Softcell Technologies, developing modern frontend applications using React, Next.js and TypeScript. Built reusable UI components, managed application state and implemented responsive interfaces using Tailwind CSS, Jotai and Ant Design.",
+      "Built Cloud Protect at Softcell Technologies, a SaaS product for analysing cloud costs across AWS, Azure and GCP, with a separate microservice for each provider. Managed its Docker deployments on on-premise servers. Built with React, Next.js, TypeScript, Tailwind CSS, Jotai and Ant Design.",
     icon: React.createElement(FaLaptopCode),
     date: "Oct 2024 - Sept 2025",
   },
   {
-    title: "Application Developer",
+    title: "Full-Stack Developer",
     location: "Mumbai, MH",
     description:
-      "Currently working at Ingenero Technologies on enterprise oil and gas infrastructure monitoring applications. Developing React-based dashboards using Vite, TypeScript, Recoil and Ant Design. Working on API integrations, real-time monitoring workflows, data visualization, reusable components, performance optimization and micro-frontend architecture.",
-    icon: React.createElement(FaOilWell),
-    date: "Sept 2025 - Present",
+      "Migrated about 60% of a legacy .NET application to Next.js at Pytha 3D CAD, with OAuth sign-in and a MySQL database. Also built Blocks 2D Panel Optimizer, which reduces waste when cutting sheet materials. Built with React, Next.js, TypeScript, Redux, Prisma and Tailwind CSS.",
+    icon: React.createElement(FaCube),
+    date: "Feb 2024 - Oct 2024",
+  },
+  {
+    title: "Full-Stack Developer",
+    location: "Mumbai, MH",
+    description:
+      "Delivered online bidding, government training, event booking and billing applications at NeoSoft, including REST APIs and admin dashboards. Named Employee of the Month twice, for the Mazad Admin and Pedgog projects. Built with React, Redux, TypeScript, Node.js, Express.js and MongoDB.",
+    icon: React.createElement(FaLayerGroup),
+    date: "Sept 2022 - Feb 2024",
   },
 ] as const;
 
@@ -272,6 +277,7 @@ export const skillsData: SkillGroup[] = [
       { name: "Node.js", icon: SiNodedotjs, color: "#4B9B45" },
       { name: "Express.js", icon: SiExpress },
       { name: "REST APIs" },
+      { name: "GraphQL", icon: SiGraphql, color: "#E535AB" },
       { name: "Python", icon: SiPython, color: "#3776AB" },
       { name: "Flask", icon: SiFlask },
     ],
@@ -283,6 +289,7 @@ export const skillsData: SkillGroup[] = [
       { name: "MongoDB", icon: SiMongodb, color: "#47A248" },
       { name: "Mongoose", icon: SiMongoose, color: "#C13C3C" },
       { name: "MySQL", icon: SiMysql, color: "#4A94C9" },
+      { name: "PostgreSQL", icon: SiPostgresql, color: "#4A86B8" },
       { name: "Prisma", icon: SiPrisma },
       { name: "Redis", icon: SiRedis, color: "#DC382D" },
     ],
@@ -295,6 +302,7 @@ export const skillsData: SkillGroup[] = [
       { name: "Microsoft Azure", icon: SiMicrosoftazure, color: "#0078D4" },
       { name: "Docker", icon: SiDocker, color: "#2496ED" },
       { name: "Kubernetes", icon: SiKubernetes, color: "#326CE5" },
+      { name: "Nginx", icon: SiNginx, color: "#009639" },
       { name: "Terraform", icon: SiTerraform, color: "#8C5AC8" },
       { name: "Jenkins", icon: SiJenkins, color: "#D24939" },
       { name: "HashiCorp Vault", icon: SiVault },
@@ -325,11 +333,13 @@ export const skillsData: SkillGroup[] = [
     ],
   },
   {
-    domain: "Testing",
+    domain: "Testing & Quality",
     summary: "Catching bugs before users do",
     skills: [
       { name: "Playwright", icon: SiPlaywright, color: "#2EAD33" },
       { name: "Vitest", icon: SiVitest, color: "#6E9F18" },
+      { name: "SonarQube", icon: SiSonarqube, color: "#4E9BCD" },
+      { name: "OpenTelemetry", icon: SiOpentelemetry, color: "#F5A800" },
     ],
   },
 ];

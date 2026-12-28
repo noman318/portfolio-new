@@ -13,3 +13,15 @@ html.dark {
 .borderBlack {
   @apply border border-black/10;
 }
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #2563eb !important;
+  outline-offset: 3px !important;
+}
+
+html.dark :is(a, button, input, textarea):focus-visible {
+  outline-color: #93c5fd !important;
+}

@@ -18,33 +18,25 @@ const About = () => {
     >
       <SectionHeading>About me</SectionHeading>
       <p className="mb-3">
-        After graduating with a degree in{" "}
-        <span className="font-medium">Computer Engineering</span>, I decided to
-        pursue my passion for programming. I started a Software Development
-        Internship and learned{" "}
-        <span className="font-medium">full-stack web development</span>.{" "}
-        <span className="italic">My favorite part of programming</span> is the
-        problem-solving aspect. I <span className="underline">love</span> the
-        feeling of finally figuring out a solution to a problem. My core stack
-        is{" "}
+        I lead two applications for oil and gas projects at{" "}
+        <span className="font-medium">Ingenero Technologies</span> in Mumbai.
+        Since 2022 I've also worked on an auction platform, a workflow tool for
+        Delhi Police and a product that tracks cloud costs across AWS, Azure and
+        GCP.
+      </p>
+
+      <p className="mb-3">
+        My core stack is{" "}
         <span className="font-medium">
-          React, Next.js, TypeScript, Node.js, Express, and MongoDB
+          React, Next.js, TypeScript, Node.js, Express and MongoDB
         </span>
-        . I am always looking to learn new
-        technologies.
-        {/* I am currently looking for a{" "}
-        <span className="font-medium">full-time position</span> as a software
-        developer. */}
+        . I also run Azure DevOps pipelines, deploy with Docker, and build AI
+        agents with Python and CrewAI. The part I enjoy most is finally cracking
+        a hard problem.
       </p>
 
       <p>
-        <span className="italic">When I'm not coding</span>, I enjoy playing
-        video games, watching movies, and travelling. I also enjoy{" "}
-        <span className="font-medium">learning new things</span>.
-        {/* . I am currently
-        learning about{" "}
-        <span className="font-medium">history and philosophy</span>. I'm also
-        learning how to play the guitar. */}
+        Away from code, I play video games, watch movies and travel.
       </p>
     </motion.section>
   );

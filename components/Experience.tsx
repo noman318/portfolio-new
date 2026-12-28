@@ -13,7 +13,7 @@ import SectionHeading from "./SectionHeading";
 import { useTheme } from "@/context/ThemeContextProvider";
 
 export default function Experience() {
-  const { ref } = useSectionInView("Experience");
+  const { ref } = useSectionInView("Experience", 0.3);
   const { theme } = useTheme();
 
   return (
