@@ -69,9 +69,10 @@ const Intro = () => {
       >
         <span className="font-bold">Hello, I'm Shaikh Noman.</span> I'm a{" "}
         <span className="font-bold">full-stack developer</span> with{" "}
-        <span className="font-bold">4+ years</span> of experience. I enjoy
-        building <span className="italic">sites & apps</span>. My focus is{" "}
-        <span className="underline">MERN stack and (Next.js)</span>.
+        <span className="font-bold">4+ years</span> of experience. I build web
+        apps end to end with the <span className="font-bold">MERN stack</span>{" "}
+        and <span className="font-bold">Next.js</span>, from the interface to
+        cloud deployment.
       </motion.h1>
       <motion.div
         className="flex flex-col sm:flex-row items-center justify-center gap-2 px-4 text-lg font-medium"
@@ -102,16 +103,20 @@ const Intro = () => {
 
         <a
           className="bg-white p-4 text-gray-700 hover:text-gray-950 flex items-center gap-2 rounded-full focus:scale-[1.15] hover:scale-[1.15] active:scale-105 transition cursor-pointer borderBlack dark:bg-white/10 dark:text-white/60"
-          href="https://linkedin.com"
+          href="https://www.linkedin.com/in/shaikh-mohd-noman-769917215"
           target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn"
         >
           <BsLinkedin />
         </a>
 
         <a
           className="bg-white p-4 text-gray-700 flex items-center gap-2 text-[1.35rem] rounded-full focus:scale-[1.15] hover:scale-[1.15] hover:text-gray-950 active:scale-105 transition cursor-pointer borderBlack dark:bg-white/10 dark:text-white/60"
-          href="https://github.com"
+          href="https://github.com/noman318"
           target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub"
         >
           <FaGithubSquare />
         </a>
