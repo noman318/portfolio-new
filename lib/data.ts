@@ -8,7 +8,7 @@ import awsVaultImg from "@/public/aws-infrastructure-automation-1x1.png";
 import docAgentImg from "@/public/vectorforge.png";
 import vectorForgeImg from "@/public/docAnalyzerAgent.png";
 import React from "react";
-import { FaReact } from "react-icons/fa";
+import { FaCube, FaLaptopCode, FaLayerGroup, FaOilWell } from "react-icons/fa6";
 import type { IconType } from "react-icons";
 import {
   SiAmazonaws,
@@ -82,7 +82,7 @@ export const experiencesData = [
     location: "Mumbai, MH",
     description:
       "Worked at NeoSoft as a Full-Stack Developer, developing responsive web applications and REST APIs using React, Redux, TypeScript, Node.js, Mongoose and MongoDB. Focused on reusable components, application development and database integration.",
-    icon: React.createElement(FaReact),
+    icon: React.createElement(FaLayerGroup),
     date: "Sept 2022 - Feb 2024",
   },
   {
@@ -90,7 +90,7 @@ export const experiencesData = [
     location: "Mumbai, MH",
     description:
       "Worked at Pyth 3D CAD, building interactive web applications using React, Next.js, TypeScript and Redux. Developed frontend features, integrated backend APIs and worked with Prisma, MySQL and Tailwind CSS.",
-    icon: React.createElement(FaReact),
+    icon: React.createElement(FaCube),
     date: "Feb 2024 - Oct 2024",
   },
   {
@@ -98,7 +98,7 @@ export const experiencesData = [
     location: "Mumbai, MH",
     description:
       "Worked at Softcell Technologies, developing modern frontend applications using React, Next.js and TypeScript. Built reusable UI components, managed application state and implemented responsive interfaces using Tailwind CSS, Jotai and Ant Design.",
-    icon: React.createElement(FaReact),
+    icon: React.createElement(FaLaptopCode),
     date: "Oct 2024 - Sept 2025",
   },
   {
@@ -106,7 +106,7 @@ export const experiencesData = [
     location: "Mumbai, MH",
     description:
       "Currently working at Ingenero Technologies on enterprise oil and gas infrastructure monitoring applications. Developing React-based dashboards using Vite, TypeScript, Recoil and Ant Design. Working on API integrations, real-time monitoring workflows, data visualization, reusable components, performance optimization and micro-frontend architecture.",
-    icon: React.createElement(FaReact),
+    icon: React.createElement(FaOilWell),
     date: "Sept 2025 - Present",
   },
 ] as const;
