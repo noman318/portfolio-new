@@ -19,7 +19,7 @@ const About = () => {
       <SectionHeading>About me</SectionHeading>
       <p className="mb-3">
         After graduating with a degree in{" "}
-        <span className="font-medium">Computer Enginnering</span>, I decided to
+        <span className="font-medium">Computer Engineering</span>, I decided to
         pursue my passion for programming. I started a Software Development
         Internship and learned{" "}
         <span className="font-medium">full-stack web development</span>.{" "}
@@ -28,9 +28,9 @@ const About = () => {
         feeling of finally figuring out a solution to a problem. My core stack
         is{" "}
         <span className="font-medium">
-          React, MongoDB, Node.js, Express, and Next.js
+          React, Next.js, TypeScript, Node.js, Express, and MongoDB
         </span>
-        . I am also familiar with TypeScript. I am always looking to learn new
+        . I am always looking to learn new
         technologies.
         {/* I am currently looking for a{" "}
         <span className="font-medium">full-time position</span> as a software

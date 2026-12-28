@@ -89,7 +89,7 @@ export const experiencesData = [
     title: "Full-Stack Developer",
     location: "Mumbai, MH",
     description:
-      "Worked at Pyth 3D CAD, building interactive web applications using React, Next.js, TypeScript and Redux. Developed frontend features, integrated backend APIs and worked with Prisma, MySQL and Tailwind CSS.",
+      "Worked at Pytha 3D CAD, building interactive web applications using React, Next.js, TypeScript and Redux. Developed frontend features, integrated backend APIs and worked with Prisma, MySQL and Tailwind CSS.",
     icon: React.createElement(FaCube),
     date: "Feb 2024 - Oct 2024",
   },
@@ -132,12 +132,7 @@ export const projectsData = [
     title: "AI-Powered Document Analysis Agent",
     description:
       "A team of AI agents that reads documents, splits the analysis into tasks and returns structured insights.",
-    tags: [
-      "Python",
-      "CrewAI",
-      "LLMs",
-      "Prompt Engineering",
-    ],
+    tags: ["Python", "CrewAI", "LLMs", "Prompt Engineering"],
     imageUrl: docAgentImg,
     liveUrl: "#",
   },
@@ -157,7 +152,7 @@ export const projectsData = [
       "Cloudinary",
     ],
     imageUrl: princeEnggImg,
-    liveUrl: "https://prince-engineers-billing-system.onrender.com/",
+    liveUrl: "#",
   },
   {
     title: "Cloud Protect",
@@ -174,7 +169,7 @@ export const projectsData = [
       "GCP",
     ],
     imageUrl: cpImg,
-    liveUrl: "https://cloud-protect-app.com",
+    liveUrl: "#",
   },
   {
     title: "Blocks 2D Panel Optimizer",
@@ -211,14 +206,7 @@ export const projectsData = [
     title: "AWS Infrastructure Automation",
     description:
       "Hands-on DevOps project: provisions AWS servers, networking and access with Terraform, and keeps secrets in HashiCorp Vault using AppRole login.",
-    tags: [
-      "AWS",
-      "EC2",
-      "IAM",
-      "Terraform",
-      "HashiCorp Vault",
-      "Docker",
-    ],
+    tags: ["AWS", "EC2", "IAM", "Terraform", "HashiCorp Vault", "Docker"],
     imageUrl: awsVaultImg,
     liveUrl: "#",
   },

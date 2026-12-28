@@ -3,6 +3,7 @@ import { projectsData } from "@/lib/data";
 import { useScroll, motion, useTransform } from "framer-motion";
 import Image from "next/image";
 import { useRef } from "react";
+import { BsArrowUpRight } from "react-icons/bs";
 
 type ProjectCardProps = (typeof projectsData)[number];
 
@@ -11,6 +12,7 @@ const ProjectCard = ({
   description,
   tags,
   imageUrl,
+  liveUrl,
 }: ProjectCardProps) => {
   const ref = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({
@@ -34,6 +36,17 @@ const ProjectCard = ({
           <p className="mt-2 leading-relaxed text-gray-700 dark:text-white/70">
             {description}
           </p>
+          {liveUrl !== "#" && (
+            <a
+              href={liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`View ${title} live`}
+              className="mt-2 inline-flex items-center gap-1.5 self-start py-1 font-medium underline underline-offset-4 hover:no-underline"
+            >
+              View live <BsArrowUpRight aria-hidden className="text-sm" />
+            </a>
+          )}
           <ul className="flex flex-wrap mt-4 gap-2 sm:mt-auto sm:pt-4">
             {tags.map((tag, index) => (
               <li
