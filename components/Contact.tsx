@@ -2,11 +2,13 @@
 import { sendEmail } from "@/actions/sendEmail";
 import { useSectionInView } from "@/hooks/hooks";
 import { motion } from "framer-motion";
+import { useRef } from "react";
 import SectionHeading from "./SectionHeading";
 import SubmitBtn from "./SubmitBtn";
 import toast from "react-hot-toast";
 const Contact = () => {
   const { ref } = useSectionInView("Contact", 0.5);
+  const formRef = useRef<HTMLFormElement>(null);
 
   return (
     <motion.section
@@ -36,6 +38,7 @@ const Contact = () => {
       </p>
 
       <form
+        ref={formRef}
         className="mt-10 flex flex-col text-left dark:text-black"
         action={async (formData) => {
           const { error } = await sendEmail(formData);
@@ -45,6 +48,7 @@ const Contact = () => {
             return;
           }
 
+          formRef.current?.reset();
           toast.success("Email sent successfully!");
         }}
       >
